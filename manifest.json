@@ -1,0 +1,7 @@
+{
+  "name": "altium-mcp-unified",
+  "version": "1.0.0",
+  "description": "Unified MCP server for Altium Designer (Live app scripting and File offline manipulation)",
+  "executable": "python",
+  "args": ["server/main.py"]
+}
